@@ -1,0 +1,6 @@
+{
+  "best_epoch": 83,
+  "best_validation_mae": 7.161972980792559,
+  "completed_epochs": 100,
+  "test_used_for_selection": false
+}

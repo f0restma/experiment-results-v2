@@ -1,0 +1,20 @@
+{
+  "data": "/home/pinchen/cvhw/project_final/project2-network-publish/DATASET/appa-real-release",
+  "device": "cuda",
+  "epochs": 100,
+  "batch_size": 12,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "label_mode": "sampled",
+  "min_epochs": 40,
+  "patience": 20,
+  "limit": 0,
+  "model": "regularized",
+  "out": "\u5b9e\u9a8c\u7ed3\u679c_v2/run_02/regularized",
+  "resume": false,
+  "torch_version": "2.5.1+cu124",
+  "parameters": 65840613,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "validation_age": "original floating apparent_age_avg"
+}

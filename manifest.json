@@ -1,0 +1,123 @@
+{
+  "original_name": "实验结果_v2.zip",
+  "original_size": 2936860232,
+  "original_sha256": "6050ff95f07f24e6a7f8eb43e2e532211f0340b2f4d2e2a2592870f343484374",
+  "parts": [
+    {
+      "name": "experiment-results-v2.zip.part001",
+      "size": 1610612736,
+      "sha256": "8f14d832f7aa08da61d0fa73c6b7bc8a97818e1735dde04d6e63d4d23c3958c0"
+    },
+    {
+      "name": "experiment-results-v2.zip.part002",
+      "size": 1326247496,
+      "sha256": "b855f42d4ac7bf324436abe01a02f81844bc60ac283c424e40a96486c7d8e765"
+    }
+  ],
+  "archive_contents": [
+    {
+      "path": "实验结果_v2/run_01/data_check/data_check.json",
+      "size": 52
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/best.pt",
+      "size": 263424136
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/best_valid_predictions.csv",
+      "size": 95717
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/config.json",
+      "size": 550
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/history.csv",
+      "size": 10375
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/last.pt",
+      "size": 526829504
+    },
+    {
+      "path": "实验结果_v2/run_01/regularized/summary.json",
+      "size": 130
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/best.pt",
+      "size": 263339324
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/best_valid_predictions.csv",
+      "size": 95713
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/config.json",
+      "size": 540
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/history.csv",
+      "size": 10579
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/last.pt",
+      "size": 526704519
+    },
+    {
+      "path": "实验结果_v2/run_01/strict/summary.json",
+      "size": 129
+    },
+    {
+      "path": "实验结果_v2/run_02/data_check/data_check.json",
+      "size": 52
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/best.pt",
+      "size": 263424136
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/best_valid_predictions.csv",
+      "size": 95717
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/config.json",
+      "size": 550
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/history.csv",
+      "size": 10339
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/last.pt",
+      "size": 526829504
+    },
+    {
+      "path": "实验结果_v2/run_02/regularized/summary.json",
+      "size": 130
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/best.pt",
+      "size": 263339324
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/best_valid_predictions.csv",
+      "size": 95713
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/config.json",
+      "size": 540
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/history.csv",
+      "size": 10547
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/last.pt",
+      "size": 526704519
+    },
+    {
+      "path": "实验结果_v2/run_02/strict/summary.json",
+      "size": 129
+    }
+  ]
+}
